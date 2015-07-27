@@ -46,9 +46,9 @@ Note that though we added both the development and production libraries, we opte
 ![angularJS test](http://i.imgur.com/MPP1Vnp.png)
 
 - The Bootstrap **well** followed by the class **well-lg** creates the effect of an accent box with margins
-	- The row class just groups everything together. It would be useful if there was multi-column content.
-	- The lead class in the paragraph emphasizes the text as the leading content in the well
-	- The {{}} indicates an AngularJS expression that needs to be evaluated and replaced in the file during execution.
+    - The row class just groups everything together. It would be useful if there was multi-column content.
+    - The lead class in the paragraph emphasizes the text as the leading content in the well
+    - The {{}} indicates an AngularJS expression that needs to be evaluated and replaced in the file during execution.
 - Thus, executing the project gives:
 
 ![AngularJS test](http://i.imgur.com/Y8VWvfy.png)
@@ -61,9 +61,9 @@ The goal of this part is to create a single page with various sections with the 
 First create a guest.css file, which will store our layout and other style changes
 - Create a new CSS file named **guest.css** in the war/js folder.
 - In this file, add to the **body** tag to have **relative position**.
-	- This is required by the Bootstrap **scroll spy** feature, which will be explained later.   
+    - This is required by the Bootstrap **scroll spy** feature, which will be explained later.   
 - Create a new class called **menu-link** that applies a 70px padding to the top of the element
-	- This is necessary because we will use a overlapping menu at the top of the page, and when an element is selected from the menu, it must be shown under the menu. The menu is around 50px, and we added 20px to allow some spacing.
+    - This is necessary because we will use a overlapping menu at the top of the page, and when an element is selected from the menu, it must be shown under the menu. The menu is around 50px, and we added 20px to allow some spacing.
 
 At this point, the guest.css looks like this:
 
@@ -75,16 +75,21 @@ At this point, the guest.css looks like this:
 
 - Add the attributes of the scroll spy to the **guest.html** main body:
 ![body tag with scroll spy attributes](http://i.imgur.com/0q1uUDI.png)
-	- The attribute **data-spy** will enable the Bootstrap spy mechanism on the body, with the strategy for “scroll”.
+    - The attribute **data-spy** will enable the Bootstrap spy mechanism on the body, with the strategy for “scroll”.
     - The attribute **data-target** will indicate which is the navigation element that will be updated based on the relative position in the body. 
     - A scroll spy mechanism is automatic selecting the menu item in the menu as one will scroll the element to which it is attached (in our case the body).
 
 - Now we can add a navigation container for the menu:
 ![navigation container](http://i.imgur.com/HvNWfuk.png)
-	- Make sure to remove all the old contents of the body
+    - Make sure to remove all the old contents of the body
     - The nav element is a Bootstrap element indicating a navigation section.
     - The navbar and navbar-default class is the default for a navigation bar like a horizontal menu.
-	- The navbar-fixed-top is indicating that the menu will remain all the time at the top of the screen.When you scroll the text will scroll under the menu but the menu will stay on top.
-	- The navbar-inverse is changing the colors of the menu in inverse colors compared with the page.This way the menu will contrast.
-	- The id name of the menu, guest-main-menu must be the same with the name indicated in the spy scroll target attribute.
-	- We will format the menu in a container (leaving on larger devices a border around the text) 
+    - The navbar-fixed-top is indicating that the menu will remain all the time at the top of the screen.When you scroll the text will scroll under the menu but the menu will stay on top.
+    - The navbar-inverse is changing the colors of the menu in inverse colors compared with the page.This way the menu will contrast.
+    - The id name of the menu, guest-main-menu must be the same with the name indicated in the spy scroll target attribute.
+    - We will format the menu in a container (leaving on larger devices a border around the text)
+- The menu will have 4 parts:
+    - At the left the brand name (application name)
+    - Then the navigation for content
+    - At the right the navigation for user login and subscribe
+    - The navigation toggle button
