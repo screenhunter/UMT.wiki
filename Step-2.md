@@ -93,3 +93,16 @@ At this point, the guest.css looks like this:
     - Then the navigation for content
     - At the right the navigation for user login and subscribe
     - The navigation toggle button
+
+Start with the navigation toggle button.
+- The navigation toggle button is used for devices with a small screen. When the screen is small the menu will be hide and the toggle button shown. Clicking on the button the menu will appear or disappear. If the screen is large the toggle button is not shown:
+![navigation toggle](http://i.imgur.com/lCllNAK.png)
+    - The navigation toggle button and the brand are part of the navigation bar header, shown by the **navbar-header** class. 
+    - The button is displayed as a toggle button for the navigation bar, collapsing the content, by the classes **navbar-toggle collapsed**
+    - The type of toggle is marked by the attribute **data-toggle**, in our case, **collapse**
+    - The part of the menu that is collapsed or expanded when the button is pressed is marked by the **data-target** attribute, in our case is the id: **guest-main-menu-collapsable**.  
+    - The next element is for screen readers to describe the button,  being marked with the class **sr-only**
+
+Next is the brand icon and name.
+- Also part of the menu header are the brand (application) icon and name:
+![brand icon](http://i.imgur.com/sTLsC75.png)
