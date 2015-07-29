@@ -156,3 +156,5 @@ When working with user information we must be sure that the information is prote
     - In the **appengine-web.xml**, modify the **application** attribute to contain your project ID from the google project console:
 ![Google Project ID](http://i.imgur.com/0QaIxhj.png)
 ![application attribute](http://i.imgur.com/0D4XQ2D.png)
+- In any web browser, whether it be on your phone or your computer, you should now be able to view the site at its link: https://1-dot-{PROJECT ID HERE}.appspot.com
+![deployed application](http://i.imgur.com/TlAJJZS.png)
