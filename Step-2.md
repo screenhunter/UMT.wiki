@@ -1,7 +1,7 @@
-##Step 2:	Creating a Guest View.
+##Step 2: Creating a Guest View.
 For the application we will create a guest view that will be publicly accessible.  To do this, we will create a folder, guest, in which we will add all the dedicated files for a guest.
 
-###Part 1:	Configuring the Project Template
+###Part 1: Configuring the Project Template
 - In the war folder, create a new folder named **guest** (This folder will group all files for a guest.
 - Create a file named **guest.html** in the guest folder
 - In the html file, define the type of file, html, and language, en.
@@ -55,7 +55,7 @@ Note that though we added both the development and production libraries, we opte
 
 Note that if AngularJS was not running properly, the **3** would appear as **{{1+2}}**
 
-###Part 2:	Single page navigation with a main menu
+###Part 2: Single page navigation with a main menu
 The goal of this part is to create a single page with various sections with the main menu always present on the screen and navigation control. No functionality or text will be entered, but it is a simple example of using Bootstrap to create a fast prototype of a site
 
 First create a guest.css file, which will store our layout and other style changes
@@ -85,7 +85,7 @@ At this point, the guest.css looks like this:
     - The nav element is a Bootstrap element indicating a navigation section.
     - The navbar and navbar-default class is the default for a navigation bar like a horizontal menu.
     - The navbar-fixed-top is indicating that the menu will remain all the time at the top of the screen. When you scroll the text will scroll under the menu but the menu will stay on top.
-    - The navbar-inverse is changing the colors of the menu in inverse colors compared with the page.This way the menu will contrast.
+    - The navbar-inverse is changing the colors of the menu in inverse colors compared with the page. This way the menu will contrast.
     - The id name of the menu, guest-main-menu must be the same with the name indicated in the spy scroll target attribute.
     - We will format the menu in a container (leaving on larger devices a border around the text)
 - The menu will have 4 parts:
@@ -137,3 +137,22 @@ Thus now we have a working navigation bar. You can test the following features:
 - Scrolling on the page will highlight the current item on the menu bar
 - Using a small browser should result in the navigation items compressing into a 3 bar icon:
 ![3 bar example](http://i.imgur.com/XdQqt5S.png)
+
+###Part 3: Subscription with Application Account
+
+####Frontend Development
+The next objective in our application is to create a subscription form for an application account.
+
+When working with user information we must be sure that the information is protected on the way from the client to server and back. To do so, we must work with a secure communication protocol. To enable a secure communication with our application we will need to set the security constraints for our server.
+- Open the file **web.xml** in the folder **web/WEB-INF**. At the end of the file, add the security constraint (you may have to select the source option in the bottom left corner):
+![security constraint](http://i.imgur.com/KVZF1JU.png)
+    - The pattern is indicating the entire application path. If you want only part of your application to be confidential you can group the secure part under a given folder and keep part of the application public. 
+    - The transport for the entire application must be **CONFIDENTIAL**
+- We should also change the default welcome page to **guest.html**. This is accomplished by editing the **welcome-file** property in the **web.xml** file:
+![welcome-file property](http://i.imgur.com/NUM9LUR.png)
+- In the local web server, the communication will not be encrypted. You will access the page as an HTTP page: [http://localhost:8888/guest/guest.html](http://localhost:8888/guest/guest.html)
+- Deploy the application on GAE.
+    - You will have to create a project at [https://console.developers.google.com/](https://console.developers.google.com/). For this tutorial, we selected a project ID of **user-management-tutorial**. You will have to select a different ID for your personal projects.
+    - In the **appengine-web.xml**, modify the **application** attribute to contain your project ID from the google project console:
+![Google Project ID](http://i.imgur.com/0QaIxhj.png)
+![application attribute](http://i.imgur.com/0D4XQ2D.png)
