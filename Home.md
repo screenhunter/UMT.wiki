@@ -3,5 +3,6 @@
 Feel free to download the package as a working user management system, or follow the tutorial to build it yourself!
 
 Table of Contents:
-* [[Steps 0, 1|Steps 0, 1]]
+* [[Step 0|Step 0]]
+* [[Step 1|Step 1]]
 * [[Step 2|Step 2]]
