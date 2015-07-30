@@ -1,7 +1,8 @@
-##Step 2: Creating a Guest View.
-For the application we will create a guest view that will be publicly accessible.  To do this, we will create a folder, guest, in which we will add all the dedicated files for a guest.
+#Step 2: Creating a Guest View.
 
-###Part 1: Configuring the Project Template
+##2.1: Configuring the Project Template
+
+###2.1.1: The guest.html file
 - In the war folder, create a new folder named **guest** (This folder will group all files for a guest.
 - Create a file named **guest.html** in the guest folder
 - In the html file, define the type of file, html, and language, en.
@@ -15,7 +16,7 @@ Executing the project should give the following guest page:
 
 ![display page](http://i.imgur.com/NIwXOd2.png)
 
-Next, add some header and meta information to the page.
+###2.1.2: Add header information about your guest view
 - Add meta information about the site to the head of the guest page:
 
 ![meta information](http://i.imgur.com/P7hjt0I.png)
@@ -24,12 +25,10 @@ Next, add some header and meta information to the page.
 
 ![tab name](http://i.imgur.com/i8RpZ9r.png)
 
-Now add Bootstrap and AngularJS to the **guest.html** file.
+###2.1.3: Add Bootstrap and AngularJS to your guest.html file
 - Add the jQuery and Bootstrap libraries to the head:
-
 ![libraries](http://i.imgur.com/TxvNzhe.png)
-
-Note that though we added both the development and production libraries, we opted to use the development libraries here. In production, you may even link to public repositories for the libraries.
+    - Note that though we added both the development and production libraries, we opted to use the development libraries here. In production, you may even link to public repositories for the libraries.
 - To test the Bootstrap library, change the Hello World message to a quote with some Bootstrap styling:
 
 ![bootstrap test](http://i.imgur.com/An3DKcd.png)
@@ -55,7 +54,7 @@ Note that though we added both the development and production libraries, we opte
 
 Note that if AngularJS was not running properly, the **3** would appear as **{{1+2}}**
 
-###Part 2: Single page navigation with a main menu
+###2.2: Single page navigation with a main menu
 The goal of this part is to create a single page with various sections with the main menu always present on the screen and navigation control. No functionality or text will be entered, but it is a simple example of using Bootstrap to create a fast prototype of a site
 
 First create a guest.css file, which will store our layout and other style changes
