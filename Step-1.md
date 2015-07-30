@@ -24,4 +24,4 @@
  
 ![war folder contents](http://i.imgur.com/CmbdcoX.png)
 
-View the project files at the end of this step here: [Files after Step 1 Completed](https://github.com/screenhunter/UMT/tree/eb0d06dae485cd2a1ea61ce920b335ea36aa821b)
+View the project files at the end of this step here: [Project after Step 1 Completed](https://github.com/screenhunter/UMT/tree/eb0d06dae485cd2a1ea61ce920b335ea36aa821b)
