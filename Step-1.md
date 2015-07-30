@@ -1,21 +1,21 @@
 #Step 1: Create project and add in dependencies.
-##Part 1:	Create a new *Web Application Project* in eclipse
+##1.1: Create a new *Web Application Project* in eclipse
 - Name: UserManagement
 - package: um
 - Uncheck **Use Google Web Toolkit**
 - Make sure **Generate project sample code** is checked
 
-##Part 2:	Add JQuery to your project
+##2.2: Add JQuery to your project
 - Download the latest version of JQuery from [here](http://jquery.com/download/)
 - Create a folder **js** in the war folder of the project
 - Copy both **jquery-{version}.js** and **jquery-{version}.min.js** to the js folder
 
-##Part 3:	Add Bootstrap to your project
+##1.3: Add Bootstrap to your project
 - Download the latest version of Bootstrap from [here](http://getbootstrap.com/getting-started/)
 - Copy the css and fonts folders into the war folder
 - Copy the contents of the Bootstrap js folder into the war js folder
 
-##Part 4:	Add AngularJs to your project
+##1.4: Add AngularJs to your project
 - Download the latest version of AngularJs from [here](https://angularjs.org)
 - Copy **angular.js** and **angular.min.js** to the js folder
 - Copy **angular-route.js**, **angular-route.min.js**, **angular-sanitize.js**, and **angular-sanitize.min.js** to the js folder
