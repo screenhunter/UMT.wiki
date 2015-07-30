@@ -5,7 +5,7 @@
 - Uncheck **Use Google Web Toolkit**
 - Make sure **Generate project sample code** is checked
 
-##2.2: Add JQuery to your project
+##1.2: Add JQuery to your project
 - Download the latest version of JQuery from [here](http://jquery.com/download/)
 - Create a folder **js** in the war folder of the project
 - Copy both **jquery-{version}.js** and **jquery-{version}.min.js** to the js folder
