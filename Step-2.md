@@ -54,7 +54,7 @@ Executing the project should give the following guest page:
 
 Note that if AngularJS was not running properly, the **3** would appear as **{{1+2}}**
 
-###2.2: Single page navigation with a main menu
+##2.2: Single page navigation with a main menu
 The goal of this part is to create a single page with various sections with the main menu always present on the screen and navigation control. No functionality or text will be entered, but it is a simple example of using Bootstrap to create a fast prototype of a site
 
 First create a guest.css file, which will store our layout and other style changes
@@ -93,7 +93,7 @@ At this point, the guest.css looks like this:
     - At the right the navigation for user login and subscribe
     - The navigation toggle button
 
-Start with the navigation toggle button.
+###2.2.1: The navigation toggle button
 - The navigation toggle button is used for devices with a small screen. When the screen is small the menu will be hide and the toggle button shown. Clicking on the button the menu will appear or disappear. If the screen is large the toggle button is not shown:
 ![navigation toggle](http://i.imgur.com/lCllNAK.png)
     - The navigation toggle button and the brand are part of the navigation bar header, shown by the **navbar-header** class. 
@@ -102,7 +102,7 @@ Start with the navigation toggle button.
     - The part of the menu that is collapsed or expanded when the button is pressed is marked by the **data-target** attribute, in our case is the id: **guest-main-menu-collapsable**.  
     - The next element is for screen readers to describe the button,  being marked with the class **sr-only**
 
-Next is the brand icon and name.
+###2.2.2: The brand icon and name
 - Also part of the menu header are the brand (application) icon and name:
 ![brand icon](http://i.imgur.com/sTLsC75.png)
     - It is always good to have a brand image (icon). You can do one fast and then replace with another one. In our case we used a blue smiley face.  
@@ -113,7 +113,7 @@ Next is the brand icon and name.
 
 ![brand part of header](http://i.imgur.com/aNmjrml.png)
 
-Now for the collapsible menu.
+###2.2.3: The collapsible menu parts
 - The remaining two parts of the menu are grouped in the collapsible part of the menu.
 ![Collapsible menu](http://i.imgur.com/MRzI6op.png)
     - The design of the collapsible part is indicated by the classes: #collapse navbar-collapse#
@@ -121,6 +121,7 @@ Now for the collapsible menu.
     - The menu groups and their items are indicated by ul, li elements.  For this design all references must be inside the page.
     - To align menu items toward the right you must include the class: #navbar-right# for those items, as it is the case for login and subscribe above.
 
+###2.2.4:Sample content for testing
 This concludes the creation of the menu, so lets test it with some sample data
 - Add sample content as follows:
 ![sample menu content](http://i.imgur.com/gHaX8OM.png)
@@ -137,11 +138,12 @@ Thus now we have a working navigation bar. You can test the following features:
 - Using a small browser should result in the navigation items compressing into a 3 bar icon:
 ![3 bar example](http://i.imgur.com/XdQqt5S.png)
 
-###Part 3: Subscription with Application Account
+##2.3: Subscription with Application Account
 
-####Frontend Development
+###2.3.1: Frontend Development
 The next objective in our application is to create a subscription form for an application account.
 
+####2.3.1.1: Secure communication and welcome file
 When working with user information we must be sure that the information is protected on the way from the client to server and back. To do so, we must work with a secure communication protocol. To enable a secure communication with our application we will need to set the security constraints for our server.
 - Open the file **web.xml** in the folder **web/WEB-INF**. At the end of the file, add the security constraint (you may have to select the source option in the bottom left corner):
 ![security constraint](http://i.imgur.com/KVZF1JU.png)
@@ -157,3 +159,5 @@ When working with user information we must be sure that the information is prote
 ![application attribute](http://i.imgur.com/0D4XQ2D.png)
 - In any web browser, whether it be on your phone or your computer, you should now be able to view the site at its link: https://1-dot-{PROJECT ID HERE}.appspot.com
 ![deployed application](http://i.imgur.com/TlAJJZS.png)
+
+####2.3.1.2: Angular Application (module) and controller
