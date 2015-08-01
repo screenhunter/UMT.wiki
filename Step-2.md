@@ -163,3 +163,12 @@ When working with user information we must be sure that the information is prote
 ####2.3.1.2: Angular Application (module) and controller
 First we need to add an AngularJS application (main module) and a controller for the operations related to the subscription
 - Create a new javascript file **guest-app.js** in the war/guest folder
+- Create the module **guestApp**
+![guestApp module](http://i.imgur.com/ihQoOwY.png)
+    - The **DEBUG** global variable is used to determine if log messages are shown. This is a useful technique to allow fast deployment. When the code is deployed or runs correctly, the DEBUG is made false
+    - The created module **guestApp** is stored in a global variable as many other AngularJS elements will be created in it.
+- Create the controller **SubscribeController** to manage the subscriptions:
+![SubscribeController](http://i.imgur.com/oolXAMf.png)
+    - The **$http** service is allowing the controller to exchange information with the server using http communication
+    - The **$scope** service is allowing the ht,l template to be transformed in the user view. In it we will access the current instantiation of the template. Through it we can access the values entered by the user.
+    - The **$window** service will allow us to access the main browsing window and for instance to change the current page viewed.
