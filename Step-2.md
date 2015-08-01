@@ -172,3 +172,13 @@ First we need to add an AngularJS application (main module) and a controller for
     - The **$http** service is allowing the controller to exchange information with the server using http communication
     - The **$scope** service is allowing the ht,l template to be transformed in the user view. In it we will access the current instantiation of the template. Through it we can access the values entered by the user.
     - The **$window** service will allow us to access the main browsing window and for instance to change the current page viewed.
+
+####2.3.1.3: The subscription form in AngularJS
+Next we will describe how the template will use the newly created application module and controller.
+- To indicate that AngularJS module will control the entire file, the html element in **guest.html** will be annotated with the attribute **data-ng-app**:
+![annotated html element](http://i.imgur.com/z4j1y1a.png)
+- We will change the design for the subscription menu link, by creating a section title that will be followed by the subscription form. The subscription form was created with a small well:
+![subscription menu link](http://i.imgur.com/ta6TP8d.png)
+    - The menu link class is outside the well in order for the padding space to be white above the title.
+- At this point, the menu link title should look like this:
+![subscription view](http://i.imgur.com/zljNfC3.png)
