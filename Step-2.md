@@ -121,7 +121,7 @@ At this point, the guest.css looks like this:
     - The menu groups and their items are indicated by ul, li elements.  For this design all references must be inside the page.
     - To align menu items toward the right you must include the class: #navbar-right# for those items, as it is the case for login and subscribe above.
 
-###2.2.4:Sample content for testing
+###2.2.4: Sample content for testing
 This concludes the creation of the menu, so lets test it with some sample data
 - Add sample content as follows:
 ![sample menu content](http://i.imgur.com/gHaX8OM.png)
@@ -161,3 +161,5 @@ When working with user information we must be sure that the information is prote
 ![deployed application](http://i.imgur.com/TlAJJZS.png)
 
 ####2.3.1.2: Angular Application (module) and controller
+First we need to add an AngularJS application (main module) and a controller for the operations related to the subscription
+- Create a new javascript file **guest-app.js** in the war/guest folder
