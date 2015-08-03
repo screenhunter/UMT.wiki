@@ -182,3 +182,5 @@ Next we will describe how the template will use the newly created application mo
     - The menu link class is outside the well in order for the padding space to be white above the title.
 - At this point, the menu link title should look like this:
 ![subscription view](http://i.imgur.com/zljNfC3.png)
+- After the title, inside the subscribe menu link we will include he form that will display the interaction for subscription:
+![subscription form div]()
