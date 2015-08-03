@@ -124,7 +124,7 @@ At this point, the guest.css looks like this:
 ###2.2.4: Sample content for testing
 This concludes the creation of the menu, so lets test it with some sample data
 - Add sample content as follows:
-![sample menu content](http://i.imgur.com/gHaX8OM.png)
+![sample menu content](http://i.imgur.com/kccLcMe.png)
     - Each link from the menu is marked with the class **menu-link** that we created in the CSS file. This is adding some top padding so when selected the element will not be covered by the title.
     - The first element is a large well, indicated by class: **well well-lg**.
     - This generates a nice background to this element:
@@ -178,7 +178,7 @@ Next we will describe how the template will use the newly created application mo
 - To indicate that AngularJS module will control the entire file, the html element in **guest.html** will be annotated with the attribute **data-ng-app**:
 ![annotated html element](http://i.imgur.com/z4j1y1a.png)
 - We will change the design for the subscription menu link, by creating a section title that will be followed by the subscription form. The subscription form was created with a small well:
-![subscription menu link](http://i.imgur.com/ta6TP8d.png)
+![subscription menu link](http://i.imgur.com/xA21jhf.png)
     - The menu link class is outside the well in order for the padding space to be white above the title.
 - At this point, the menu link title should look like this:
 ![subscription view](http://i.imgur.com/zljNfC3.png)
