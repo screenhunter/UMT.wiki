@@ -184,3 +184,13 @@ Next we will describe how the template will use the newly created application mo
 ![subscription view](http://i.imgur.com/zljNfC3.png)
 - After the title, inside the subscribe menu link we will include he form that will display the interaction for subscription:
 ![subscription form div](http://i.imgur.com/uyecvSW.png)
+    - The name of the form, **subscribeForm**, will identify the form in the template and must be distinct. I added the type of element as a suffix to be sure I will select the form name when needed. I added the name of the part as a prefix subscribe, to identify the menu-link in which we are. These prefix/suffix conventions will be used for other names as well.
+    - Attribute **novalidate** will disable the form validation methods.
+    - Attribute **role** is indicating the role of the element (in our case the default role as a form).
+    - AngularJS attribute: **data-ng-controller** is specifying the controller for this form. In our case is **SubscribeController**. Also it is introducing an alias for the controller that will be used in the form: **subscribeCtrl**. The alias is handy because the name of the controller might be verbose.
+    - AngularJS attribute: **data-ng-submit** is indicating the function of the controller that will be called when the form is submitted. This must be an existing function in the controller definition. We will describe this function below in the next section.
+- Next we will create the design for the email input. Initially the input field will look like this:
+    - If an error is made, it will prompt the user in 2 different ways:
+    - If it is valid:
+    - If it is autocompleted or filled in some other way:
+    - To implement this:
