@@ -163,6 +163,7 @@ When working with user information we must be sure that the information is prote
 ####2.3.1.2: Angular Application (module) and controller
 First we need to add an AngularJS application (main module) and a controller for the operations related to the subscription
 - Create a new javascript file **guest-app.js** in the war/guest folder
+    - Be sure to link to this javascript file:
 - Create the module **guestApp**
 ![guestApp module](http://i.imgur.com/ihQoOwY.png)
     - The **DEBUG** global variable is used to determine if log messages are shown. This is a useful technique to allow fast deployment. When the code is deployed or runs correctly, the DEBUG is made false
@@ -218,9 +219,14 @@ Next we will describe how the template will use the newly created application mo
 - Next is the submit button.
     - The class **btn-xs** means it is a small button.
     - The class **btn-success** represents a green button.
-    - The attribute **data-ng-disabled** specifies when the button is disabled
-    - 
-
-If!a!subscribing!command!was!send!to!the!server!and!an!answer!is! waited
+    - The attribute **data-ng-disabled** specifies when the button is disabled. It will disable:
+        - If a subscribing command was sent to the server and it is waiting for a response.
+        - If the form is invalid
+    - The text of the button starts with an icon and continues with the name "Subscribe".
+- Next there are 2 text fields that will display depending on the result of the subscription. One will show if an error appears, the other if the subscription was successful.
+    - The class **alert-danger** shows a red box with the error message.
+    - The class **alert-success** shows a green box with a success message.
+    - The message is computed based on the controller variables: **errorMessage**, **errorDetails**, **successMessage**, and **successDetails**. They must be set in the controller. If the variables are null, nothing is shown.
+- This concludes the template modifications. Now all that is left is the controller itself.
 
 ####2.3.1.4: Angular Application (module) and controller
