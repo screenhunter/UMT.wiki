@@ -3,7 +3,9 @@
 ##2.1: Configuring the Project Template
 
 ###2.1.1: The guest.html file
-- In the war folder, create a new folder named **guest** (This folder will group all files for a guest.
+For the application, we will create a guest view that will be publicly accessible. For clarity, as well as functionality, we will create a guest folder in which all the dedicated files will be kept.
+
+- In the war folder, create a new folder named **guest**.
 - Create a file named **guest.html** in the guest folder
 - In the html file, define the type of file, html, and language, en.
 - Add an empty head, and a body with a hello world message.
