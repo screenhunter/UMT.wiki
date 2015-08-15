@@ -193,4 +193,34 @@ Next we will describe how the template will use the newly created application mo
     - If an error is made, it will prompt the user in 2 different ways:
     - If it is valid:
     - If it is autocompleted or filled in some other way:
-    - To implement this:
+- To implement this functionality:
+    - Along with this, add these classes to the **guest.css** file
+    - All the email-related elements are grouped together in an **form-group**. This will cause the elements to be shown together when they are displayed
+    - First we will have a label line on which we will show both the label name but also hints, warnings and errors. This is a compact way to offer dynamic feedback to the user. Be sure you keep the messages short, otherwise they will scroll on small screens.
+    - The label has an attribute **for** that must specify which input element the label is associated with. Be sure to use the same name: **subscribeUserEmailInput**.
+    - On the same line with the label, we have a hint. The **hint-text** class was created in the css file to show the text in gray.
+         - The hint text here is "(required)" in italics.
+    - The AngularJS magic is in the **data-ng-show** attribute that will specify whether the hint is shown or not. In our case, it is shown:
+        - If the user has not started to enter a email address in the input field of the form. This is handled by the line **!subscribeForm.subscribeUserEmailInput.$dirty**. The **$dirty** attribute of an input field is true as soon as the user started to type in the field.
+        - If the entry in the field is invalid based on the validation tests for that input field. This is indicated by the attribute **$invalid**.
+        - Note that these two checks are automatically called by the AngularJS framework as the user types in the input field. Then, the **ng-show** expression is dynamically recomputed. If the value of the expression is true, the text is shown. If it's false, then the text is hidden.
+    - Also, on the label line, an error message is displayed if one is dynamically detected. The error is shown in red, as defined in the **error-text** css class.
+    - The condition to show an error is for the user to start typing in the input field (i.e. is dirty) and the field is invalid. Moreover, if the error is caused by an improper email format (**$error.email**) the message "This is not an email address" is shown. If the email is empty, the message "Email is required" is shown. You can see how easy is to create a pretty sophisticated error system, just using default fields.
+    - Finally, the input field itself.
+        - It has the type **email**.
+        - It has the class **form-control**.
+        - The name of the input field is used in several places, so you must be sure it is named without ambiguity. Thus, we gave it the name: **subscribeUserEmailInput**.
+        - The attribute **placeholder** represents the text that will be shown before the user starts typing.
+        - The attribute **data-ng-model** links the user view and the model. The value represents the name of the variable in the model that will store the value of the input field. The variable and the input field are synchronized; modifying one modifies the other.
+        - The attribute **required** reflects that the value for this input is required.
+    - In order to create the coloring effects on the input field, we created 2 CSS styles in the **guest.css**.
+- Similar to the email form group, we create a form group for the password:
+- Next is the submit button.
+    - The class **btn-xs** means it is a small button.
+    - The class **btn-success** represents a green button.
+    - The attribute **data-ng-disabled** specifies when the button is disabled
+    - 
+
+If!a!subscribing!command!was!send!to!the!server!and!an!answer!is! waited
+
+####2.3.1.4: Angular Application (module) and controller
