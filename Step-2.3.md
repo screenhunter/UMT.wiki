@@ -1,4 +1,4 @@
-#Step 2: Creating a Guest View
+#Step 2: Creating a Guest View.
 
 ##2.3: Subscription with Application Account
 
