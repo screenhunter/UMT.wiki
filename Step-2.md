@@ -230,3 +230,14 @@ Next we will describe how the template will use the newly created application mo
 - This concludes the template modifications. Now all that is left is the controller itself.
 
 ####2.3.1.4: Angular Application (module) and controller
+Next we create the AngularJS controller, which controls the form we previously created.
+- In **guest-app.js**, add the following code in the controller:
+    - The name of the controller must be the same name used in **guest.html**. Be careful to make sure to remain consistent, since the system is case-sensitive as well.
+    - The controller uses 3 services; all must be specified in the controller definition, as indicated. Be sure to include the list of services and the controller execution function arguments in the same order.
+    - In practice, it is good to save the controller in a global variable. This comes in handy when referring to the controller in delayed functions. Also, it is useful to use this variable instead of **this** for accessing the attributes since it results in clearer code.
+    - We initialize the messages (both **error** and **success**) to **null** and **subscribe** to **false** since the server subscribe process has not yet started.
+    - I also added some debug messages to better understand what is happening. This is useful when debugging javascript in the web browser, as the browser console can display messages (indicating where the error may occur, if one is thrown).
+    - The next two functions are initializing the controller success and error attributes with some provided values. Also, when such initialization occurs, it is clear that the system is not currently in the process of subscribing to the server.
+- The next function is called when the form is submitted. Again, be careful to match the name of the function to the one used in the template (**guest.html**).
+    - When the form is submitted, the **subscribing** flag is set to **true**.
+    - The data from the form is extracted in the **data** variable. In the form, the model variable named **subscribedUser** has two attributes: **email** and **password**. **data** will have the same structure. This is the structure that we will send to the server using JSON.
