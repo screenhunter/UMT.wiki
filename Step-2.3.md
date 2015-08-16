@@ -108,4 +108,7 @@ Next we create the AngularJS controller, which controls the form we previously c
     - For debugging purposes, the data that will be sent to the server is shown in the console.
     - Then the main function of subscribe is included. It is a HTTP request sent to the server. It is a **POST** request because it will modify the server data if it is successful.
         - The POST URL is **/guest/subscribeuser**. It is important to note this URL since we will need to write the servlet listening to it server-side.
-        - Then the form data is included.
+        - The form data is included in the request.
+        - The first function, **success**, uses the data and status returned from the servers as parameters. If data is returned, then the subscription was successful. If not, then an error is expected.
+        - The second function, **error**, is called if an error appears. It displays the error to the user. If the error is identified as a bad request from the user, then a detailed error message is shown to be received from the server.
+        - You can see that the command to change the current window address is commented out. After we will test the server side of the application, we can move on and start to create the user portal.
