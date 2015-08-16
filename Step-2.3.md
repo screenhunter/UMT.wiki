@@ -103,3 +103,9 @@ Next we create the AngularJS controller, which controls the form we previously c
 - The next function is called when the form is submitted. Again, be careful to match the name of the function to the one used in the template (**guest.html**).
     - When the form is submitted, the **subscribing** flag is set to **true**.
     - The data from the form is extracted in the **data** variable. In the form, the model variable named **subscribedUser** has two attributes: **email** and **password**. **data** will have the same structure. This is the structure that we will send to the server using JSON.
+    - Error data is then reset.
+    - Success messages are indicated by the "Saving...." message.
+    - For debugging purposes, the data that will be sent to the server is shown in the console.
+    - Then the main function of subscribe is included. It is a HTTP request sent to the server. It is a **POST** request because it will modify the server data if it is successful.
+        - The POST URL is **/guest/subscribeuser**. It is important to note this URL since we will need to write the servlet listening to it server-side.
+        - Then the form data is included.
