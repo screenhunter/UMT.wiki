@@ -112,3 +112,23 @@ Next we create the AngularJS controller, which controls the form we previously c
         - The first function, **success**, uses the data and status returned from the servers as parameters. If data is returned, then the subscription was successful. If not, then an error is expected.
         - The second function, **error**, is called if an error appears. It displays the error to the user. If the error is identified as a bad request from the user, then a detailed error message is shown to be received from the server.
         - You can see that the command to change the current window address is commented out. After we will test the server side of the application, we can move on and start to create the user portal.
+
+####2.3.1.5 Testing your front-end
+Before we start to work on the backend, we need should test the front-end. We don't expect it to run fully, but its a great time to test the error situations.
+- Test your application as localhost
+    - During testing, try to provide invalid values for **email** and **password** and check that the correct error messages are shown and that the **SUBMIT** button is not active.
+    - If you try to submit data to the server, an error should be returned, since the servlet has not been written yet.
+- Deploy your application to GAE
+- Test the deployed application
+    - Try the tests for various devices and sizes.
+    - Check and make sure that the errors are clearly shown.
+
+Test!your!application!as!local!host!
+2. Upload!your!application!
+3. Test!your!deployed!application!
+4. In!the!testing!try!to!provide!invalid!values!for!email!and!password!and!check!that!
+the!correct!error!messages!are!shown!and!that!the!SUBMIT!button!is!not!active.!!
+5. Also,!try!to!submit!the!data!to!the!server.!As!the!servlet!is!not!written!an!error!will!
+be!returned.!!
+6. Try!the!tests!for!various!devices,!small!size,!medium!size!and!large!size.!
+7. Check!to!see!that!the!error!is!clearly!shown,!like!below:!
