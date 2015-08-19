@@ -37,5 +37,27 @@ n!this!section!we!will!present!the!database!layer!for!creating!the!user!authenti
         - Finally at the end we must have between 2 and 4 letters and/or digits.
     - The function **checkEmail** will check if the provided email is correct: it must be not null and match the pattern above. If it does not, an error is returned.
     - Then we have a private method to set the email. First we validate the email, and if it passes we set the **prettyEmail** and **uppercaseEmail** fields.
-    - For the password, we can utilize jBCrypt to prevent storing the sensitive data in the clear. It will provide us with an encryption method to securely store the information.
-        - jBCrypt is available here: ![Link](http://www.mindrot.org/projects/jBCrypt/)
+- For the password, we can utilize jBCrypt to prevent storing the sensitive data in the clear. It will provide us with an encryption method to securely store the information.
+    - jBCrypt is available here: [Click Me!](http://www.mindrot.org/projects/jBCrypt/)
+    - Copy the contents of the downloaded **src** folder into the **src** directory in your project
+        - Copy the **LICENSE** and **README** files into the **org.mindrot.jbcrypt** package.
+    - The **setPassword** method encrypts and hashes the user's password.
+    - The **hashedPassword** field is **@Persistent**
+    - A private getter is also made.
+- The constructor is private, and will create an object with the provided **email** and **password**. No global checks are performed in the database. The caller must check if the email is already used.
+- Then we have to create public methods.
+    - The first generates a JSON relation from an authentication record. Only the email is included, as the hash must stay secret.
+        - Eclipse will give you an error stating that **JsonUtil** doesn't exist. We will create this later.
+    - The next is a global search in the database for a user already registered with a given email. This is a good example of creating a query on the database.
+        - The function will return a **UserSubscription** record if one found for the given email or **null** otherwise.
+        - The function receives a **PersistanceManager**, in order to be sure that the search is performed in the same transaction as the rest of the code, and a string **email** that is searched for.
+        - The query must specify the class on which the query is performed, in our case **UserSubscription**.
+        - A filter will select only some of the records. In our case, we want the **uppercaseEmail** to match the uppercase form of the provided email. To do so, we will filter based on the parameter **emailParam** when the query is called.
+        - We can specify the order as well. It has no effect, since we receive at most one record, but we have added it here for the sake of example.
+        - And then we declare the parameter in the same order as they appear when the query is called.
+        - The result of executing the query is captured in a list. If multiple elements are returned, only the first one is kept.
+    - The last function in the database layer is the subscribe function that will subscribe a new user if possible.
+        - We will keep the same PersistanceManager in all the operations executed during subscription. Note that again Eclipse will give you an error that **PMF** doesn't exist. This will also be created later.
+        - If we found a user already subscribed with this email, an error is sent. If not, the new object is created.
+        - Then the new object is made persistent. The method **makePersistent** saves the element in the datastore.
+- We can't test the datastore yet, so let's move on to the next step.
